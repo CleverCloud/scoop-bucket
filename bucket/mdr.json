@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
+  "version": "0.6.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CleverCloud/mdr/releases/download/v0.5.1/mdr-x86_64-pc-windows-msvc.zip",
-      "hash": "3557136572e739491f14568b680b5de6f6906ede4aedbf4f69e17195f5bc1316"
+      "url": "https://github.com/CleverCloud/mdr/releases/download/v0.6.0/mdr-x86_64-pc-windows-msvc.zip",
+      "hash": "53d2ab478b392004385d964f0c41ef80f6c338437c0899e19c5b71d61f3aab42"
     }
   },
   "bin": "mdr.exe",
